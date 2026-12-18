@@ -1,0 +1,7 @@
+# shofer-hq/py-scripts
+*.swp
+.env.*.local
+tmp/
+__pycache__/
+.venv/
+*.pyc
